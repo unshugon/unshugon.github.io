@@ -1,5 +1,6 @@
 # unshugon.github.io
 
-## プライバシーポリシー
+## Coffee Drip Timer
 
-- [Coffee Drip Timer](coffee-drip-timer/privacy/)
+- [サポート](coffee-drip-timer/support/)
+- [プライバシーポリシー](coffee-drip-timer/privacy/)
