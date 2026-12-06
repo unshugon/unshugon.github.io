@@ -9,3 +9,8 @@
 
 - [サポート](doomscrolling-breaker/support/)
 - [プライバシーポリシー](doomscrolling-breaker/privacy/)
+
+## いってきマッチョ
+
+- [サポート](itteki-matcho/support/)
+- [プライバシーポリシー](itteki-matcho/privacy/)
