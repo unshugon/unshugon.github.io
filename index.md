@@ -4,3 +4,8 @@
 
 - [サポート](coffee-drip-timer/support/)
 - [プライバシーポリシー](coffee-drip-timer/privacy/)
+
+## Doomscrolling Breaker
+
+- [サポート](doomscrolling-breaker/support/)
+- [プライバシーポリシー](doomscrolling-breaker/privacy/)
