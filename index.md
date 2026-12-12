@@ -19,3 +19,8 @@
 
 - [サポート](runpath/support/)
 - [プライバシーポリシー](runpath/privacy/)
+
+## Active Recall
+
+- [サポート](active-recall/support/)
+- [プライバシーポリシー](active-recall/privacy/)
