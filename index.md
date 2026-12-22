@@ -19,3 +19,8 @@
 
 - [サポート](active-recall/support/)
 - [プライバシーポリシー](active-recall/privacy/)
+
+## 麻雀スコア計算
+
+- [サポート](mahjong-score/support/)
+- [プライバシーポリシー](mahjong-score/privacy/)
