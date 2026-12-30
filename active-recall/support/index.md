@@ -24,9 +24,9 @@ iPad と iPhone で同じ Apple ID にサインインし、iCloud を有効に�
 
 1日に1分以上学習した日を、連続日数に数えます。今日まだ学習していなくても、昨日まで続いていれば連続日数は途切れません。
 
-### Apple Watch のポモドーロの回数が記録されない
+### Apple Watch のポモドーロは学習の記録に残りますか
 
-ポモドーロの回数は、ペアリングした iPhone の Recall に届きます。iPhone で Recall を開いてください。iPhone が近くになかったときの記録は、次に iPhone のアプリを開いたときに届きます。ポモドーロの時間は学習時間に含めず、回数だけを表示します。
+残りません。Apple Watch アプリは時間を計って区切りを知らせるだけで、iPhone や iPad の学習時間には含めません。
 
 ### Apple Watch で終了時刻を何時間後まで指定できますか
 
@@ -40,7 +40,7 @@ iPad の「読む」タブの本の一覧で、本を左にスワイプして削
 
 - iPad（iPadOS 27.2 以降）
 - iPhone（iOS 27.2 以降）
-- Apple Watch（watchOS 27.2 以降）
+- Apple Watch（watchOS 26.0 以降）
 
 ## お問い合わせ
 
